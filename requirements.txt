@@ -1,0 +1,2 @@
+# Dependências externas do projeto
+# Atualmente, nenhuma instalação adicional é necessária.
