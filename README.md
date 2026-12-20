@@ -106,6 +106,14 @@ Descrição.
 
 Indicação de uso conhecido em campanhas de ransomware.
 
+
+
+essa ferramenta teve um auxílio com a IA:
+
+
+
+
+
 as próximas atualizações:
 
 1.1 Planejada: integração com Exploit-DB
