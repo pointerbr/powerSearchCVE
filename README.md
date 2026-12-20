@@ -11,5 +11,5 @@ git clone https://github.com/pointerbr/powerSearchCVE
 cd VulnSearch
 
 ### permita a execução
-chmod +x vuln-search.py
+chmod +x Vuln-search.py
 
