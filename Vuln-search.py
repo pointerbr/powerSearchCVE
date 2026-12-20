@@ -219,7 +219,7 @@ def zero_day_search(query, limit):
 
 def main():
     parser = argparse.ArgumentParser(
-        prog="VulnSearch",
+        prog="Vuln-Search",
         description="CVE, Exploit e Zero-Day Intelligence"
     )
 
