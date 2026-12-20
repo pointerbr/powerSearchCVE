@@ -109,7 +109,7 @@ Indicação de uso conhecido em campanhas de ransomware.
 
 
 essa ferramenta teve um auxílio com a IA:
-<img src="lv_0_20261006201443.gif" alt="Logo de Perfil" class="profile-img">
+<img src="lv_0_20261006201443.gif" alt="gru feioso" class="profile-img">
 as próximas atualizações:
 
 1.1 Planejada: integração com Exploit-DB
