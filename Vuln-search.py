@@ -22,7 +22,7 @@ def request_json(url):
     req = urllib.request.Request(
         url,
         headers={
-            "User-Agent": "VulnSearch/1.0",
+            "User-Agent": "Vuln-Search/1.0",
             "Accept": "application/json"
         }
     )
