@@ -1,2 +1,2 @@
 # powerSearchCVE
-Um código que pesquisa CVEs e zero-days em alguns sites.
+Vai ser uma ferramenta de pesquisa de CVEs e zero-days
