@@ -15,3 +15,16 @@ CISA_KEV = (
 )
 
 GITHUB_API = "https://api.github.com/search/repositories"
+
+
+def request_json(url):
+    req = urllib.request.Request(
+        url,
+        headers={
+            "User-Agent": "Vuln-Search/1.0",
+            "Accept": "application/json"
+        }
+    )
+
+    with urllib.request.urlopen(req, timeout=25) as response:
+        return json.loads(response.read().decode("utf-8"))
