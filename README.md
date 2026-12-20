@@ -106,10 +106,8 @@ Descrição.
 
 Indicação de uso conhecido em campanhas de ransomware.
 
+essa ferramenta teve um auxílio com a IA
 
-
-essa ferramenta teve um auxílio com a IA:
-<img src="Screenshot_20261220-040542-273.png" alt="gru feioso" class="profile-img">
 as próximas atualizações:
 
 1.1 Planejada: integração com Exploit-DB
